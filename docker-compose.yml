@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: advpro-profiling-db
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: advpro-2024
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: my-password
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d advpro-2024"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
