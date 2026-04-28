@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1777361451706,138,HTTP Request,200,,Thread Group 1-2,text,true,,272,128,3,3,http://localhost:8080/highest-gpa,134,0,23
+1777361451806,38,HTTP Request,200,,Thread Group 1-3,text,true,,272,128,3,3,http://localhost:8080/highest-gpa,34,0,1
+1777361451706,138,HTTP Request,200,,Thread Group 1-1,text,true,,272,128,3,3,http://localhost:8080/highest-gpa,134,0,23
+1777361451904,14,HTTP Request,200,,Thread Group 1-4,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,14,0,1
+1777361452006,11,HTTP Request,200,,Thread Group 1-5,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,11,0,0
+1777361452105,8,HTTP Request,200,,Thread Group 1-6,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,8,0,0
+1777361452203,12,HTTP Request,200,,Thread Group 1-7,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,12,0,1
+1777361452304,14,HTTP Request,200,,Thread Group 1-8,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,14,0,1
+1777361452402,11,HTTP Request,200,,Thread Group 1-9,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,11,0,1
+1777361452501,9,HTTP Request,200,,Thread Group 1-10,text,true,,272,128,1,1,http://localhost:8080/highest-gpa,9,0,1
